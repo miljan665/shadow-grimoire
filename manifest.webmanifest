@@ -1,0 +1,23 @@
+{
+  "name": "The Shadow Grimoire",
+  "short_name": "Grimoire",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#160e20",
+  "theme_color": "#21152e",
+  "icons": [
+    {
+      "src": "https://media.forgecdn.net/avatars/thumbnails/296/517/256/256/637340833425366321.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

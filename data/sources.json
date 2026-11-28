@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Icy Veins",
+    "url": "https://www.icy-veins.com/wow-forever/affliction-warlock-ranged-dps-pve-guide/",
+    "enabled": false
+  },
+  {
+    "name": "Mobalytics",
+    "url": "https://mobalytics.gg/wow-forever/classes/affliction-warlock-guide",
+    "enabled": false
+  },
+  {
+    "name": "Wowhead",
+    "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/dps-leveling-tips",
+    "enabled": false
+  },
+  {
+    "name": "Blizzard",
+    "url": "https://worldofwarcraft.blizzard.com/",
+    "enabled": false
+  }
+]
