@@ -1,4 +1,21 @@
 {
-  "checked_at": null,
-  "sources": []
+  "checked_at": "2026-11-29T07:37:37.826412+00:00",
+  "sources": [
+    {
+      "name": "Icy Veins",
+      "status": "Disabled pending permission review"
+    },
+    {
+      "name": "Mobalytics",
+      "status": "Disabled pending permission review"
+    },
+    {
+      "name": "Wowhead",
+      "status": "Disabled pending permission review"
+    },
+    {
+      "name": "Blizzard",
+      "status": "Disabled pending permission review"
+    }
+  ]
 }
